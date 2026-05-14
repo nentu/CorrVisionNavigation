@@ -1,0 +1,327 @@
+[
+    {
+        "name": "ViT-B-16-quickgelu",
+        "weights": "dfn2b",
+        "results": {
+            "val": {
+                "epoch": 0,
+                "AMI_level0": -0.00010141205846153014,
+                "NMI_level0": 0.9999849482736656,
+                "mean_average_precision_level0": 0.20478240689085878,
+                "mean_average_precision_at_r_level0": 0.11260196208112873,
+                "mean_reciprocal_rank_level0": 0.26467350125312805,
+                "precision_at_1_level0": 0.15873015873015872,
+                "r_precision_level0": 0.1288548752834467
+            }
+        },
+        "desc": "Small and smart"
+    },
+    {
+        "name": "ViT-H-14-378-quickgelu",
+        "weights": "dfn5b",
+        "results": {
+            "test": {
+                "AMI_level0": 0.18933094528817956,
+                "NMI_level0": 0.9097060556463834,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.3092560553633218,
+                "mean_average_precision_level0": 0.37617888445917796,
+                "mean_reciprocal_rank_level0": 0.37617889046669006,
+                "precision_at_1_level0": 0.3092560553633218,
+                "r_precision_level0": 0.3092560553633218
+            },
+            "val": {
+                "AMI_level0": -0.00010135041203921572,
+                "NMI_level0": 0.9999849482736658,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.11260196208112873,
+                "mean_average_precision_level0": 0.20478240689085878,
+                "mean_reciprocal_rank_level0": 0.26467350125312805,
+                "precision_at_1_level0": 0.15873015873015872,
+                "r_precision_level0": 0.1288548752834467
+            }
+        },
+        "desc": "best mean acc"
+    },
+    {
+        "name": "ViT-L-14",
+        "weights": "openai",
+        "results": {
+            "val": {
+                "epoch": 0,
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "mean_average_precision_level0": 0.16573957006598708,
+                "mean_average_precision_at_r_level0": 0.09422902494331065,
+                "mean_reciprocal_rank_level0": 0.22251051664352417,
+                "precision_at_1_level0": 0.14285714285714285,
+                "r_precision_level0": 0.11012849584278155
+            }
+        },
+        "desc": "biggest openai"
+    },
+    {
+        "name": "ViT-B-16-quickgelu",
+        "weights": "my-finetuned",
+        "results": {
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.12996504157218441,
+                "mean_average_precision_level0": 0.24408509495561168,
+                "mean_reciprocal_rank_level0": 0.31258636713027954,
+                "precision_at_1_level0": 0.19047619047619047,
+                "r_precision_level0": 0.15173847316704459
+            }
+        },
+        "desc": "My finetune"
+    },
+    {
+        "name": "tanganke/clip-vit-base-patch32_eurosat",
+        "weights": "-",
+        "results": {
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.1315895061728395,
+                "mean_average_precision_level0": 0.2561731259256994,
+                "mean_reciprocal_rank_level0": 0.29923927783966064,
+                "precision_at_1_level0": 0.1746031746031746,
+                "r_precision_level0": 0.1552437641723356
+            }
+        },
+        "desc": ""
+    },
+    {
+        "name": "hf_hub:cm93/resnet18-eurosat",
+        "weights": "-",
+        "results": {
+            "test": {
+                "AMI_level0": 0.10621890788453404,
+                "NMI_level0": 0.8999928073847085,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.1656574394463668,
+                "mean_average_precision_level0": 0.20178690918181372,
+                "mean_reciprocal_rank_level0": 0.20178692042827606,
+                "precision_at_1_level0": 0.1656574394463668,
+                "r_precision_level0": 0.1656574394463668
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.02775022045855379,
+                "mean_average_precision_level0": 0.07674476619548691,
+                "mean_reciprocal_rank_level0": 0.09481347352266312,
+                "precision_at_1_level0": 0.03968253968253968,
+                "r_precision_level0": 0.03743386243386244
+            }
+        },
+        "desc": ""
+    },
+    {
+        "name": "hf_hub:cm93/resnet50-eurosat",
+        "weights": "-",
+        "results": {
+            "test": {
+                "AMI_level0": 0.08307500456740799,
+                "NMI_level0": 0.8963001362726909,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.11548442906574395,
+                "mean_average_precision_level0": 0.1570970406572462,
+                "mean_reciprocal_rank_level0": 0.15709704160690308,
+                "precision_at_1_level0": 0.11548442906574395,
+                "r_precision_level0": 0.11548442906574395
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.011488095238095238,
+                "mean_average_precision_level0": 0.04501782667233213,
+                "mean_reciprocal_rank_level0": 0.057531826198101044,
+                "precision_at_1_level0": 0.015873015873015872,
+                "r_precision_level0": 0.01521164021164021
+            }
+        },
+        "desc": ""
+    },
+    {
+        "name": "resnet50",
+        "weights": "resnet50_fmow_rgb_gassl-da43d987",
+        "results": {
+            "test": {
+                "AMI_level0": 0.15262376602574795,
+                "NMI_level0": 0.9053523405804231,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.26081314878892736,
+                "mean_average_precision_level0": 0.3052218124605593,
+                "mean_reciprocal_rank_level0": 0.305221825838089,
+                "precision_at_1_level0": 0.26081314878892736,
+                "r_precision_level0": 0.26081314878892736
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.39920644552319307,
+                "mean_average_precision_level0": 0.5832176976375086,
+                "mean_reciprocal_rank_level0": 0.6601610779762268,
+                "precision_at_1_level0": 0.48543689320388345,
+                "r_precision_level0": 0.4442787794729542
+            }
+        },
+        "desc": ""
+    },
+    {
+        "name": "resnet18",
+        "weights": "resnet18_sentinel2_rgb_seco-cefca942",
+        "results": {
+            "test": {
+                "AMI_level0": 0.2539992670280599,
+                "NMI_level0": 0.9190427069588446,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.41219723183391005,
+                "mean_average_precision_level0": 0.4820118510388968,
+                "mean_reciprocal_rank_level0": 0.4820118546485901,
+                "precision_at_1_level0": 0.41219723183391005,
+                "r_precision_level0": 0.41219723183391005
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.42338765603328704,
+                "mean_average_precision_level0": 0.5895552301867791,
+                "mean_reciprocal_rank_level0": 0.6477996110916138,
+                "precision_at_1_level0": 0.5048543689320388,
+                "r_precision_level0": 0.4541377716134998
+            }
+        },
+        "desc": "so fast: https://github.com/ServiceNow/seasonal-contrast"
+    },
+    {
+        "name": "resnet18",
+        "weights": "resnet18_sentinel2_rgb_moco-e3a335e3",
+        "results": {
+            "test": {
+                "AMI_level0": 0.2070516507083164,
+                "NMI_level0": 0.9130926737064874,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.3313148788927336,
+                "mean_average_precision_level0": 0.4032409222170269,
+                "mean_reciprocal_rank_level0": 0.40324094891548157,
+                "precision_at_1_level0": 0.3313148788927336,
+                "r_precision_level0": 0.3313148788927336
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.26187779318847276,
+                "mean_average_precision_level0": 0.40036175529276513,
+                "mean_reciprocal_rank_level0": 0.4386810064315796,
+                "precision_at_1_level0": 0.2912621359223301,
+                "r_precision_level0": 0.30283171521035596
+            }
+        },
+        "desc": "mean [0, 0, 0], std [1.1, 1.1, 1.1]"
+    },
+    {
+        "name": "resnet50",
+        "weights": "resnet50_sentinel2_rgb_seco-018bf397",
+        "results": {
+            "test": {
+                "AMI_level0": 0.2070516507083164,
+                "NMI_level0": 0.9130926737064874,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.3313148788927336,
+                "mean_average_precision_level0": 0.4032409222170269,
+                "mean_reciprocal_rank_level0": 0.40324094891548157,
+                "precision_at_1_level0": 0.3313148788927336,
+                "r_precision_level0": 0.3313148788927336
+            },
+            "val": {
+                "AMI_level0": 1.0,
+                "NMI_level0": 1.0,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.26187779318847276,
+                "mean_average_precision_level0": 0.40036175529276513,
+                "mean_reciprocal_rank_level0": 0.4386810064315796,
+                "precision_at_1_level0": 0.2912621359223301,
+                "r_precision_level0": 0.30283171521035596
+            }
+        },
+        "desc": ""
+    },
+    {
+        "name": "resnet50",
+        "weights": "moco_geo",
+        "results": {
+            "val": {
+                "AMI_level0": -5.065040414064374e-05,
+                "NMI_level0": 0.9999698960942157,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.23651756819232544,
+                "mean_average_precision_level0": 0.4049979611733612,
+                "mean_reciprocal_rank_level0": 0.45931297540664673,
+                "precision_at_1_level0": 0.3106796116504854,
+                "r_precision_level0": 0.26717521960240403
+            }
+        },
+        "desc": "Too long testing. https://github.com/sustainlab-group/geography-aware-ssl"
+    },
+    {
+        "name": "resnet50",
+        "weights": "moco_tp",
+        "results": {
+            "val": {
+                "AMI_level0": -5.065040414064374e-05,
+                "NMI_level0": 0.9999698960942157,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.4847751964863615,
+                "mean_average_precision_level0": 0.6617741275302458,
+                "mean_reciprocal_rank_level0": 0.7292656302452087,
+                "precision_at_1_level0": 0.5922330097087378,
+                "r_precision_level0": 0.5154993065187239
+            }
+        },
+        "desc": "https://github.com/sustainlab-group/geography-aware-ssl"
+    },
+    {
+        "name": "resnet50",
+        "weights": "moco_geo+tp",
+        "results": {
+            "val": {
+                "AMI_level0": -5.065040414064374e-05,
+                "NMI_level0": 0.9999698960942157,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.39920644552319307,
+                "mean_average_precision_level0": 0.5832176976375086,
+                "mean_reciprocal_rank_level0": 0.6601610779762268,
+                "precision_at_1_level0": 0.48543689320388345,
+                "r_precision_level0": 0.4442787794729542
+            }
+        },
+        "desc": "https://github.com/sustainlab-group/geography-aware-ssl"
+    },
+    {
+        "name": "swin_v2_b",
+        "weights": "aerial_swinb_mi-326d69e1",
+        "results": {
+            "val": {
+                "AMI_level0": -5.065040414064374e-05,
+                "NMI_level0": 0.9999698960942157,
+                "epoch": 0,
+                "mean_average_precision_at_r_level0": 0.06836569579288025,
+                "mean_average_precision_level0": 0.1414196041003846,
+                "mean_reciprocal_rank_level0": 0.1597338318824768,
+                "precision_at_1_level0": 0.08737864077669902,
+                "r_precision_level0": 0.07524271844660192
+            }
+        },
+        "desc": "Wrong mean and std"
+    }
+]

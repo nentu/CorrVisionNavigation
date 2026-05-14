@@ -1,0 +1,2323 @@
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 0, len list =[]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 14, len list =[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_12/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_13/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_13/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 8, len list =[1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_7/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 17, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_12/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_13/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_13/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_14/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_14/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_15/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_15/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_16/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_16/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 8, len list =[1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_7/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 13, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_12/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 7, len list =[2, 2, 2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_6/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 24, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_12/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_13/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_13/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_14/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_14/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_15/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_15/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_16/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_16/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_17/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_17/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_18/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_18/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_19/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_19/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_20/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_20/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_21/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_21/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_22/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_22/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_23/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_23/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 9, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_8/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 9, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_8/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 7, len list =[2, 2, 2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_6/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 13, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_12/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 24, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_12/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_13/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_13/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_14/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_14/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_15/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_15/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_16/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_16/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_17/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_17/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_18/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_18/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_19/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_19/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_20/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_20/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_21/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_21/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_22/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_22/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_23/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_23/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 9, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_8/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 18, len list =[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_5/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_5/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_6/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_6/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_7/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_7/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_8/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_8/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_9/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_9/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_10/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_10/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_11/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_11/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_12/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_12/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_13/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_13/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_14/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_14/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_15/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_15/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_16/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_16/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_17/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_17/'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=135
+INFO:Loader:Filter by month: len=135
+INFO:Loader:Filter by cloud: len=54
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_10/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_10/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -85.68599857142857, 11), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=393
+INFO:Loader:Filter by month: len=393
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 2, len list =[2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_11/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_11/coverage_10_1/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -85.68599857142857, 14), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=348
+INFO:Loader:Filter by month: len=348
+INFO:Loader:Filter by cloud: len=173
+INFO:Loader:Found coverage set: len = 5, len list =[4, 4, 4, 4, 4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_14/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_14/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.68599857142857, 18), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_18/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_18/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -85.25742714285714, 25), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=41
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_25/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_25/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.58998666666666, -85.25742714285714, 28), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=67
+INFO:Loader:Filter by month: len=67
+INFO:Loader:Filter by cloud: len=44
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_28/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_28/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.82885571428571, 31), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=153
+INFO:Loader:Filter by month: len=153
+INFO:Loader:Filter by cloud: len=50
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_31/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_31/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.82885571428571, 33), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=51
+INFO:Loader:Filter by month: len=51
+INFO:Loader:Filter by cloud: len=17
+INFO:Loader:Found coverage set: len = 3, len list =[1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_33/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_33/coverage_10_2/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -84.82885571428571, 35), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=49
+INFO:Loader:Filter by month: len=49
+INFO:Loader:Filter by cloud: len=24
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_35/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_35/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -84.82885571428571, 39), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=133
+INFO:Loader:Filter by month: len=133
+INFO:Loader:Filter by cloud: len=93
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_39/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_39/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(41.92332, -84.40028428571429, 40), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=302
+INFO:Loader:Filter by month: len=302
+INFO:Loader:Filter by cloud: len=137
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_40/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_40/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -84.40028428571429, 41), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=450
+INFO:Loader:Filter by month: len=450
+INFO:Loader:Filter by cloud: len=187
+INFO:Loader:Found coverage set: len = 4, len list =[1, 1, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_41/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_41/coverage_10_3/'
+INFO:Loader:Request catalog search for center=(42.92332, -84.40028428571429, 43), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=143
+INFO:Loader:Filter by month: len=143
+INFO:Loader:Filter by cloud: len=57
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_43/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_43/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -84.40028428571429, 44), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=195
+INFO:Loader:Filter by month: len=195
+INFO:Loader:Filter by cloud: len=81
+INFO:Loader:Found coverage set: len = 1, len list =[4]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_44/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_44/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(43.92332, -84.40028428571429, 46), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=93
+INFO:Loader:Filter by month: len=93
+INFO:Loader:Filter by cloud: len=46
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_46/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_46/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.97171285714286, 51), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=284
+INFO:Loader:Filter by month: len=284
+INFO:Loader:Filter by cloud: len=123
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_51/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_51/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.97171285714286, 52), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=91
+INFO:Loader:Filter by month: len=91
+INFO:Loader:Filter by cloud: len=38
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_52/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_52/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.92332, -83.97171285714286, 53), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=92
+INFO:Loader:Filter by month: len=92
+INFO:Loader:Filter by cloud: len=40
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_53/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_53/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.25665333333333, -83.97171285714286, 54), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=183
+INFO:Loader:Filter by month: len=183
+INFO:Loader:Filter by cloud: len=91
+INFO:Loader:Found coverage set: len = 1, len list =[2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_54/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_54/coverage_10_0/'
+INFO:Loader:Request catalog search for center=(44.25665333333333, -83.97171285714286, 57), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=174
+INFO:Loader:Filter by month: len=174
+INFO:Loader:Filter by cloud: len=106
+INFO:Loader:Found coverage set: len = 5, len list =[2, 2, 2, 2, 2]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_57/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_57/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(44.92332, -83.97171285714286, 59), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=84
+INFO:Loader:Filter by month: len=84
+INFO:Loader:Filter by cloud: len=58
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_59/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_59/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.25665333333333, -83.54314142857143, 61), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=472
+INFO:Loader:Filter by month: len=472
+INFO:Loader:Filter by cloud: len=209
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_61/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_61/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(42.58998666666666, -83.54314142857143, 62), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=192
+INFO:Loader:Filter by month: len=192
+INFO:Loader:Filter by cloud: len=89
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_62/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_62/coverage_10_4/'
+INFO:Loader:Request catalog search for center=(43.58998666666666, -83.11457, 75), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=178
+INFO:Loader:Filter by month: len=178
+INFO:Loader:Filter by cloud: len=104
+INFO:Loader:Found coverage set: len = 5, len list =[1, 1, 1, 1, 1]
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_0/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_0/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_1/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_1/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_2/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_2/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_3/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_3/'
+INFO:Loader:Create map_root='../../dataset/Michigan_map/area_73/coverage_10_4/'
+INFO:Loader:Create dataset_root='../../dataset/Michigan_dataset/area_73/coverage_10_4/'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._err:GDAL signalled an error: err_no=1, msg='TIFFReadEncodedStrip:Read error at scanline 4294967295; got 3278028 bytes, expected 3510528'
+INFO:rasterio._err:GDAL signalled an error: err_no=1, msg='TIFFReadEncodedStrip() failed.'
+INFO:rasterio._err:GDAL signalled an error: err_no=1, msg='KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01.tif, band 1: IReadBlock failed at X offset 0, Y offset 59: TIFFReadEncodedStrip() failed.'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._err:CPLE_AppDefined:TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._err:CPLE_AppDefined:RowsPerStrip not defined ... assuming all one strip.
+WARNING:rasterio._err:CPLE_AppDefined:TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._err:CPLE_AppDefined:TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+WARNING:rasterio._env:CPLE_AppDefined in KV4_42900_47250-01_KANOPUS_20251025_073625_20.L2.PAN.SCN01_8bit.tif: TIFFFetchNormalTag:Incompatible type for "RPCCoefficient"; tag ignored
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:rasterio._env:GDAL signalled an error: err_no=1, msg='libpoppler.so.140: cannot open shared object file: No such file or directory'
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=162
+INFO:Loader:Filter by month: len=162
+INFO:Loader:Filter by cloud: len=65
+INFO:Loader:Found coverage set: len = 4, len list =[2, 2, 2, 2]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=162
+INFO:Loader:Filter by month: len=162
+INFO:Loader:Filter by cloud: len=65
+INFO:Loader:Found coverage set: len = 4, len list =[2, 2, 2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=162
+INFO:Loader:Filter by month: len=162
+INFO:Loader:Filter by cloud: len=65
+INFO:Loader:Found coverage set: len = 4, len list =[2, 2, 2, 2]
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=0
+INFO:Loader:Filter by month: len=0
+INFO:Loader:Filter by cloud: len=0
+INFO:Loader:Found coverage set: len = 0, len list =[]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=0
+INFO:Loader:Filter by month: len=0
+INFO:Loader:Filter by cloud: len=0
+INFO:Loader:Found coverage set: len = 0, len list =[]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=0
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Request catalog search for center=(41.92332, -85.68599857142857, 10), size=array([30000, 30000])
+INFO:Loader:Got catalog response: len=0
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+INFO:Loader:Filter by month: len=252
+INFO:Loader:Filter by month: len=252
+INFO:Loader:Found coverage set: len = 5, len list =[30, 30, 30, 30, 30]
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.
+WARNING:fake_useragent:Error occurred during getting browser(s): to_pandas, but was suppressed with fallback.

@@ -1,0 +1,5 @@
+numpy==2.2.4
+opencv-python==4.10.0.84
+pyproj==3.7.1
+tqdm
+utm==0.8.1
