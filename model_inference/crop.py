@@ -160,3 +160,44 @@ def load_crops(
             if point_type:
                 crops[i] = quant_crop(crops[i], point_type)
     return crops, ptdsc_type, minLat, minLon, maxLat, maxLon
+
+
+if __name__ == "__main__":
+    name = "lenobl_3-9.calm"
+    crops, ptdsc_type, minLat, minLon, maxLat, maxLon = load_crops("./res_fast/" + name)
+    assert ptdsc_type == PointDescriptorType.e_ptdsc_type_sp0float
+    dump_crops(
+        minLat,
+        minLon,
+        maxLat,
+        maxLon,
+        crops,
+        "./tmp/" + name,
+        PointDescriptorType.e_ptdsc_type_sp1uchar,
+    )
+
+    q_crops, q_ptdsc_type, q_minLat, q_minLon, q_maxLat, q_maxLon = load_crops(
+        "./tmp/" + name, PointDescriptorType.e_ptdsc_type_sp0float
+    )
+    assert q_ptdsc_type == PointDescriptorType.e_ptdsc_type_sp1uchar
+    assert q_minLat == minLat
+    assert q_minLon == minLon
+    assert q_maxLat == maxLat
+    assert q_maxLon == maxLon
+
+    assert len(crops) == len(q_crops)
+
+    for i in range(len(crops)):
+        assert crops[i].lat == q_crops[i].lat
+        assert crops[i].lon == q_crops[i].lon
+
+    corr_list = list()
+    for i in range(len(crops)):
+        # print(np.linalg.norm(q_crops[i].emb))
+        q_crop = q_crops[i]
+        q_crop = quant_crop(q_crop, q_ptdsc_type)
+        assert abs(np.linalg.norm(q_crops[i].emb) - 1) < 1e-2
+        corr_list.append(crops[i].emb.dot(q_crops[i].emb))
+    corr_list = np.array(corr_list)
+    assert abs(np.min(corr_list) - 1) < 1e-2, np.min(corr_list)
+    print("Test passed!", np.min(corr_list))

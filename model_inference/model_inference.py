@@ -1,6 +1,5 @@
 import time
 import onnxruntime as ort
-import numpy as np
 
 
 class ModelInfer:

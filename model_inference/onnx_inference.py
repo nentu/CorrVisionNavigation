@@ -2,7 +2,7 @@ import sys
 import cv2
 import numpy as np
 from alm_utils import Int8Normalize
-from infer.model_infer import create_model
+from model_inference import create_model
 
 input_resolution = 224
 transform_shift = np.array([0.485, 0.456, 0.406])
@@ -40,13 +40,14 @@ def normalize_and_to_gray(
 
 
 def create_mask(img):
+    # return np.ones([224, 224], dtype=np.uint8)
     mask = np.uint8((np.max(img, 2) - np.min(img, 2)) < 15)
     mask = cv2.morphologyEx(mask, cv2.MORPH_ERODE, np.ones((5, 5)))
     return mask == 1
 
 
 class Model:
-    def __init__(self, model_path, onnx=True):
+    def __init__(self, model_path):
         # session_options.log_severity_level = 1  # Set to Info
         self.model = create_model(model_path, onnx=True)
 
@@ -69,13 +70,13 @@ class Model:
 
     def apply(self, img, mask):
         outputs = self.model.run(
-            ["img", "mask"][
+            ["img", "mask"],
+            [
                 np.float32(img)[np.newaxis, np.newaxis, ...],
                 np.float32(mask)[np.newaxis, np.newaxis, ...],
             ],
         )
-        output = outputs[0]
-        onnx_res = output[0]
+        onnx_res = outputs[0]
         onnx_res /= np.linalg.norm(onnx_res)
         return np.array(onnx_res)
 
