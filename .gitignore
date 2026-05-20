@@ -3,3 +3,7 @@ res*/
 tmp*/
 tmp*
 *.ipynb
+model_inference/data/*
+model_inference/map/*
+.vscode/
+*.jpg

@@ -3,7 +3,7 @@ import numpy as np
 import faiss
 from crop import load_crops, PointDescriptorType
 from scipy.spatial import cKDTree
-
+from tqdm import tqdm
 
 def build_index_from_files(root, step=1):
     """
@@ -20,7 +20,7 @@ def build_index_from_files(root, step=1):
         lons (list of float): Longitudes aligned with index entries.
     """
     res = []
-    for fname in os.listdir(root):
+    for fname in tqdm(os.listdir(root), desc="Reading map"):
         crop = load_crops(os.path.join(root, fname), PointDescriptorType.e_ptdsc_type_sp0float)[0]
         coords = [[item.lat, item.lon, item.emb] for item in crop[::step]]
         res += coords

@@ -1,6 +1,6 @@
 import numpy as np
 import cv2
-from onnx_inference import Model
+from onnx_inference import Model, create_mask
 import faiss
 
 from utils import build_index_from_files, nms_idx_2d, geographic_to_web_mercator
@@ -16,7 +16,7 @@ class VisualSearch:
             f"loaded: {len(self.lats_lons)}: square: {(len(self.lats_lons) / 4) ** 0.5}"
         )
 
-    def search(self, img, lat=None, lon=None, R=30_000, k=10):
+    def search(self, img, mask=None, lat=None, lon=None, R=30_000, k=10):
         """
         Searches the index for the k nearest neighbors using cosine similarity.
 
@@ -31,9 +31,13 @@ class VisualSearch:
             list of dict: Each dict contains 'lat', 'lon', and 'similarity' (cosine similarity).
         """
         x_y = geographic_to_web_mercator(np.array([[lat, lon]]))
-        img = cv2.resize(img, (224, 224), interpolation=cv2.INTER_CUBIC)
+        img = cv2.resize(img, (224, 224), interpolation=cv2.INTER_AREA)
+        if mask is None:
+            mask = create_mask(img)
+        img = self.model.transform(img)
 
-        query_emb = self.model.preprocess_apply(img)
+        # query_emb = self.model.preprocess_apply(img)
+        query_emb = self.model.apply(img, mask)
         # Ensure query is float32 and has correct shape
         query_emb = np.expand_dims(query_emb, axis=0)  # shape (1, 256)
 
