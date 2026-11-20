@@ -1,6 +1,8 @@
-import sys
+import time
+
 import cv2
 import numpy as np
+import onnxruntime as ort
 from alm_utils import Int8Normalize
 from model_inference import create_model
 
@@ -40,10 +42,37 @@ def normalize_and_to_gray(
 
 
 def create_mask(img):
-    # return np.ones([224, 224], dtype=np.uint8)
-    mask = np.uint8((np.max(img, 2) - np.min(img, 2)) < 15)
+    mask = np.uint8(np.min(img, 2) > 5)
+    mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((5, 5)))
     mask = cv2.morphologyEx(mask, cv2.MORPH_ERODE, np.ones((5, 5)))
     return mask == 1
+
+
+class ONNXRTInfer:
+    def __init__(self, model_path):
+        super().__init__(model_path)
+        sess_options = ort.SessionOptions()
+        sess_options.graph_optimization_level = (
+            ort.GraphOptimizationLevel.ORT_ENABLE_EXTENDED
+        )
+        self.sess = ort.InferenceSession(model_path, sess_options)
+
+    def run(self, input_names, input_data, ret_perf_time=False):
+
+        super().run(input_names, input_data)
+        # inputs = {k: np.float16(v) for (k, v) in zip(input_names, input_data)}
+        inputs = {k: v for (k, v) in zip(input_names, input_data)}
+        start = time.perf_counter()
+        res = self.sess.run(None, inputs)
+        end = time.perf_counter()
+        # print(f"Execution time (onnx): {end - start:.6f} seconds")
+
+        if len(res) == 1:
+            res = res[0]
+        if ret_perf_time:
+            return res, end - start
+        else:
+            return res
 
 
 class Model:

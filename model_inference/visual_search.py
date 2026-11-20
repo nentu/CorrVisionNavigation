@@ -34,8 +34,10 @@ class VisualSearch:
         img = cv2.resize(img, (224, 224), interpolation=cv2.INTER_AREA)
         if mask is None:
             mask = create_mask(img)
-        img = self.model.transform(img)
+        self.prev_mask = mask
 
+        img = self.model.transform(img)
+        self.prev_tv = self.model.int8Normalize.apply(img, mask)
         # query_emb = self.model.preprocess_apply(img)
         query_emb = self.model.apply(img, mask)
         # Ensure query is float32 and has correct shape
@@ -46,7 +48,7 @@ class VisualSearch:
 
         query_2d = np.array(x_y, dtype="float32")
         # FAISS range_search needs squared radius
-        lims, D, I = self.index_coord.range_search(query_2d, R**2)
+        lims, D, I = self.index_coord.range_search(query_2d, (R * 2) ** 2)
 
         # Extract IDs of points inside the radius
         ids_in_radius = I[lims[0] : lims[1]]
