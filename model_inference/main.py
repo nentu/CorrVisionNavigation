@@ -1,14 +1,19 @@
-import time
 import os
-from visual_search import VisualSearch, create_mask
+import time
+
 from matplotlib import pyplot as plt
+from visual_search import VisualSearch, create_mask
 
 # Example usage
 if __name__ == "__main__":
     import cv2
     from plotly import express as px
 
-    alm = VisualSearch("./data/sim_model_raw_mask_2_inputs.", "./map/")
+    alm = VisualSearch(
+        "./data/sim_model_raw_mask_2_inputs.",
+        "./map/",
+        legacy_model=True,
+    )
 
     default_img_id = "1234"
     root = "/home/artem/Documents/relocation/data/begunizi/summer_14_2_view/tv"
@@ -50,5 +55,7 @@ if __name__ == "__main__":
             for i, (lat, lon, sim) in enumerate(res)
         ]
 
-        px.scatter_map(res, 0, 1, 2, hover_name=3, map_style="satellite").show(rendered="browser")
+        px.scatter_map(res, 0, 1, 2, hover_name=3, map_style="satellite").show(
+            rendered="browser"
+        )
     cv2.destroyAllWindows()
